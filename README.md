@@ -15,6 +15,10 @@ I'm a BCA student exploring the world of technology, with a growing interest in 
 - Python
 - HTML
 - CSS
+- ### 🛠️ My Tech Stack
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,html,css,vscode,github](https://skillicons.dev/icons?i=python,html,css,vscode,github)" /> \</p>
+
 
 ### ✨ Featured Project
 **APTIVAI**  
