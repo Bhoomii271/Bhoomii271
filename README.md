@@ -15,17 +15,16 @@ I'm a BCA student exploring the world of technology, with a growing interest in 
 - Python
 - HTML
 - CSS
-- ### 🛠️ My Tech Stack
+  
+### 🛠️ My Tech Stack
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,html,css,vscode,github](https://skillicons.dev/icons?i=python,html,css,vscode,github)" /> \</p>
+![My Skills](https://skillicons.dev/icons?i=python,html,css,vscode,github)
 
 ### 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Bhoomii271&show_icons=true&title_color=ff69b4&icon_color=ff69b4&text_color=ffffff&bg_color=0d1117" height="165"/>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Bhoomii271&show_icons=true&theme=dark)
 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bhoomii271&layout=compact&title_color=ff69b4&text_color=ffffff&bg_color=0d1117" height="165"/>
-</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Bhoomii271&layout=compact&theme=dark)
 
 ### ✨ Featured Project
 **APTIVAI**  
