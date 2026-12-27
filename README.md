@@ -1,4 +1,31 @@
-## Hi there 👋
+# Hey, I'm Bhoomi! 🎀
+
+### Turning curiosity into code.
+
+I'm a BCA student exploring the world of technology, with a growing interest in Artificial Intelligence, Machine Learning, and Python.
+
+### 🌷 A little about me
+- 🎓 BCA Student | 2027
+- 🐍 Learning Python
+- 🤖 Exploring AI & Machine Learning
+- 💡 Curious about how technology works
+- 🚀 Currently working on new projects
+
+### 💻 Technologies I'm exploring
+- Python
+- HTML
+- CSS
+
+### ✨ Featured Project
+**APTIVAI**  
+An adaptive career recommendation and assessment system.
+
+### 🌱 Currently
+Learning, experimenting, making mistakes, and getting better one project at a time.
+
+---
+
+*Stay curious. Keep building.* 💗
 
 <!--
 **Bhoomii271/Bhoomii271** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
