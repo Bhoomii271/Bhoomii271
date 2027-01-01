@@ -20,12 +20,6 @@ I'm a BCA student exploring the world of technology, with a growing interest in 
 
 ![My Skills](https://skillicons.dev/icons?i=python,html,css,vscode,github)
 
-### 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Bhoomii271&show_icons=true&theme=dark)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Bhoomii271&layout=compact&theme=dark)
-
 ### ✨ Featured Project
 **APTIVAI**  
 An adaptive career recommendation and assessment system.
